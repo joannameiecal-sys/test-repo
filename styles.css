@@ -1,0 +1,86 @@
+:root {
+  --bg: #fff7fb;
+  --card: #ffffff;
+  --text: #2f1e2f;
+  --accent: #d34182;
+  --accent-soft: #f7d8e7;
+  --border: #ecd8e6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background: linear-gradient(180deg, #fff9fc 0%, var(--bg) 100%);
+  line-height: 1.5;
+}
+
+.container {
+  width: min(100% - 2rem, 64rem);
+  margin-inline: auto;
+}
+
+.hero {
+  background: radial-gradient(circle at top, #ffeaf5 0%, #fff 60%);
+  padding: 3rem 0 2rem;
+  text-align: center;
+}
+
+.shop-name {
+  margin: 0;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+h1 {
+  margin: 0.5rem 0 0;
+  font-size: clamp(1.75rem, 5vw, 2.8rem);
+}
+
+.menu {
+  padding: 1.5rem 0 3rem;
+}
+
+.menu h2 {
+  margin-top: 0;
+  font-size: 1.4rem;
+}
+
+.menu-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.menu-list li {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 0.6rem;
+  padding: 0.85rem 0.9rem;
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 1rem 0 2rem;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+@media (min-width: 48rem) {
+  .hero {
+    padding-block: 4rem 3rem;
+  }
+
+  .menu {
+    padding-top: 2rem;
+  }
+}
